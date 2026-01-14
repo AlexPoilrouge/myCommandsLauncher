@@ -1,37 +1,41 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <meta charset="UTF-8" />
-    <!-- https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP -->
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self'"
-    />
-    <meta
-      http-equiv="X-Content-Security-Policy"
-      content="default-src 'self'; script-src 'self'"
-    />
-    <link rel="stylesheet" href="../css/launcher.css">
-    <title>Commands</title>
-  </head>
-  <body>
-    <div class="header">
-      <h2>Commands</h2>
-      <div class="horiz-extensor"></div>
-      <div id="buttons" >
-        <div>
-          <button id="close">
-            <img src="../icons/close_cross.svg">
-          </button>
-          <button id="shutdown">
-            <img src="../icons/shutdown.svg">
-          </button>
-        </div>
+
+<head>
+  <meta charset="UTF-8" />
+  <!-- https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'" />
+  <meta http-equiv="X-Content-Security-Policy" content="default-src 'self'; script-src 'self'" />
+  <link rel="stylesheet" href="../css/launcher.css">
+  <title>Commands</title>
+</head>
+
+<body>
+  <div class="header">
+    <h2>Commands</h2>
+    <div class="horiz-extensor"></div>
+    <div id="buttons">
+      <div>
+        <button id="close">
+          <img src="../icons/close_cross.svg">
+        </button>
+        <button id="shutdown">
+          <img src="../icons/shutdown.svg">
+        </button>
       </div>
     </div>
-    
-    <div id="cmd_render"></div>
-  </body>
+  </div>
 
-  <script src="../js/page_scripts/launcher.js"></script>
+  <div id="cmd_render"></div>
+
+  <div id="busy_screen" class="hidden">
+    <div id="busy_content">
+      <div class="spinner"></div> <!-- using css spinner -->
+      <span>Working on it…</span>
+    </div>
+  </div>
+</body>
+
+<script src="../js/page_scripts/launcher.js"></script>
+
 </html>

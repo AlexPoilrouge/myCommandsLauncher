@@ -156,3 +156,46 @@ div#buttons > div {
 	display: flex;
 	align-items: center; /* Vertical alignment */
 }
+
+
+/* Busy Screen Overlay */
+#busy_screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* translucent black */
+    z-index: 1000; /* on top of everything */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: inherit;
+    backdrop-filter: blur(2px);
+}
+
+#busy_screen.hidden {
+    display: none;
+}
+
+#busy_content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.spinner {
+    width: 40px;
+    height: 40px;
+    border: 4px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top: 4px solid white;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}

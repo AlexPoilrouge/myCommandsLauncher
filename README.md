@@ -16,6 +16,10 @@ Add a command by editing this file as per the following example:
     {
         "title": "My cool script",
         "command": "zenity --info --text \"Hello ladies and gents!\""
+    },
+    {
+        "title": "Firefox safe mode",
+        "command": "firefox -safe-mode"
     }
 ]
 ```
